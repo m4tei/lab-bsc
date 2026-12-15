@@ -1,15 +1,15 @@
-# Lab 11 — C programming with GCC
+# Laboratorul 11 — Programare C cu GCC
 
-Workspace for the Linux/GCC laboratory exercises.
+Spațiu de lucru pentru exercițiile de laborator Linux/GCC.
 
-## Environment
+## Mediu de lucru
 
-This repository is configured for GitHub Codespaces. The development container installs GCC, Make, GDB, and CMake.
+Acest repository este configurat pentru GitHub Codespaces. Containerul de dezvoltare instalează GCC, Make, GDB și CMake.
 
-## Exercises
+## Exerciții
 
-- Exercise 1: Geometric mean of N positive integers
-- Exercise 2: Tangent and cotangent of an angle
-- Exercise 3: Multi-file arithmetic and geometric means
-- Exercise 4: GCC warnings and optimization options
-- Exercise 5: Multi-file mathematical operations project
+- Exercițiul 1: Media geometrică a N numere întregi pozitive
+- Exercițiul 2: Tangenta și cotangenta unui unghi
+- Exercițiul 3: Calculul mediilor aritmetică și geometrică folosind mai multe fișiere
+- Exercițiul 4: Opțiunile GCC pentru avertismente și optimizare
+- Exercițiul 5: Proiect cu mai multe fișiere pentru operații matematice
