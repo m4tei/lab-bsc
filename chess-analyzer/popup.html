@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="popup.css">
+  <title>Stockfish Analyzer</title>
+</head>
+<body>
+  <main>
+    <header><div><h1>Stockfish</h1><p>CHESS ANALYZER</p></div><span id="engineState" class="pill">ENGINE OFF</span></header>
+    <section class="board-wrap">
+      <div id="board" aria-label="Chess board"></div>
+      <div class="board-foot"><span id="turnLabel">White to move</span><button id="resetBoard" class="quiet">Reset</button></div>
+    </section>
+    <section class="best">
+      <div class="eyebrow">BEST MOVE</div>
+      <div id="bestMove">Waiting for position…</div>
+      <div id="bestLine" class="muted">Start analysis to calculate a move.</div>
+    </section>
+    <section class="metrics">
+      <div><span class="eyebrow">EVALUATION</span><strong id="evaluation">—</strong></div>
+      <div><span class="eyebrow">DEPTH</span><strong id="depth">—</strong></div>
+      <div><span class="eyebrow">ENGINE</span><strong>SF 19 Lite</strong></div>
+    </section>
+    <section class="controls">
+      <label for="elo">Playing strength <strong id="eloValue">1900 Elo</strong></label>
+      <input id="elo" type="range" min="400" max="2800" step="100" value="1900">
+      <div class="range-labels"><span>400</span><span>2800</span></div>
+      <label for="depthSelect">Analysis depth</label>
+      <select id="depthSelect"><option>10</option><option selected>14</option><option>18</option><option>22</option><option>26</option></select>
+      <label for="fenInput">Position FEN</label>
+      <textarea id="fenInput" rows="2" spellcheck="false">rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1</textarea>
+      <div class="buttons"><button id="loadFen" class="secondary">Load FEN</button><button id="analyze">Analyze</button></div>
+      <p id="pageStatus" class="muted">No supported study position detected.</p>
+    </section>
+    <footer>Local analysis · No position data sent to a server</footer>
+  </main>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
