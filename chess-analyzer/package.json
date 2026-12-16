@@ -1,0 +1,14 @@
+{
+  "name": "stockfish-chess-analyzer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Chrome MV3 chess analysis extension using local Stockfish WASM",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "prepare:engine": "node scripts/build.mjs"
+  },
+  "dependencies": {
+    "chess.js": "^1.4.0",
+    "stockfish": "19.0.2"
+  }
+}
