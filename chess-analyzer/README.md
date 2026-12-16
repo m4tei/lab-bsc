@@ -1,6 +1,6 @@
 # Stockfish Chess Analyzer (Chrome extension)
 
-A local-first Manifest V3 extension with a mini board, FEN import, Stockfish 19 Lite WASM, adjustable engine Elo and depth.
+A local-first Manifest V3 extension with a mini board, FEN import, Stockfish 19 Lite WASM, adjustable engine Elo (the Stockfish UCI range, 1320–3190) and depth.
 
 ## Fair-play scope
 
@@ -30,7 +30,7 @@ The build copies the Stockfish Lite single-threaded JavaScript + WASM files and 
 
 - Automatic page import currently reads a FEN exposed as `fen` or `data-fen` on a supported board element. Chess-site markup changes frequently, so some pages may require a site-specific adapter.
 - If no FEN is exposed, copy the position FEN from the site's analysis tools and paste it into the extension.
-- Elo is Stockfish's approximate UCI strength limit, not a guarantee of matching a human rating.
+- Elo is Stockfish's approximate UCI strength limit (1320–3190), not a guarantee of matching a human rating. Its calibration is based on engine test conditions, not online human ratings.
 - This first version provides the mini board, legal move input, FEN import, evaluation, best move and depth controls. MultiPV and richer board overlays are planned.
 
 ## Engine licensing
