@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Stockfish Chess Analyzer",
+  "version": "0.1.0",
+  "description": "Local Stockfish analysis for study positions and completed games.",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "host_permissions": ["https://www.chess.com/*", "https://lichess.org/*"],
+  "action": { "default_popup": "popup.html", "default_title": "Stockfish Chess Analyzer" },
+  "content_scripts": [{
+    "matches": ["https://www.chess.com/analysis*", "https://www.chess.com/play/computer*", "https://lichess.org/analysis*"],
+    "js": ["content.js"],
+    "run_at": "document_idle"
+  }],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'"
+  }
+}
